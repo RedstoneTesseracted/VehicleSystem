@@ -55,17 +55,8 @@ execute unless data storage reds_vehicles:definitions working_action.arguments.p
 
 
 # Premultiply the inverse precision and "scale" so we can drop the "precision" field
+execute summon minecraft:block_display run function reds_vehicles:define/action/__premultiply_scale_precision
 kill @e[tag=vehicle.temp.premultiply,type=minecraft:block_display]
-
-summon minecraft:block_display ~ ~ ~ {Tags:["vehicle.temp.premultiply"]}
-data modify storage reds_vehicles:definitions args.transform set value [1.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,0.0f,1.0f]
-data modify storage reds_vehicles:definitions args.transform[0] set from storage reds_vehicles:definitions working_action.arguments.scale
-execute store result storage reds_vehicles:definitions args.transform[15] float 1.0 run scoreboard players get vehicle.score_precision vehicle.local
-data modify entity @e[tag=vehicle.temp.premultiply,type=minecraft:block_display,limit=1] transformation set from storage reds_vehicles:definitions args.transform
-data modify storage reds_vehicles:definitions working_action.arguments.scale set from entity @e[tag=vehicle.temp.premultiply,type=minecraft:block_display,limit=1] transformation.scale[0]
-
-kill @e[tag=vehicle.temp.premultiply,type=minecraft:block_display]
-data remove storage reds_vehicles:definitions args.transform
 data remove storage reds_vehicles:definitions working_action.arguments.precision
 
 # Success!
