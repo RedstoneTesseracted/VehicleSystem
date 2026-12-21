@@ -259,6 +259,12 @@ events: [\
               arguments: {\
                 sound: "reds_vehicles:vehicle.biplane.engine_off"\
               }\
+            },\
+            {\
+              action: "playsound",\
+              arguments: {\
+                sound: "reds_vehicles:vehicle.biplane.engine_off"\
+              }\
             }\
         ]\
     },\
