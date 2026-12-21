@@ -17,7 +17,7 @@ data modify storage reds_vehicles:definitions args.transform set value [1.0f,0.0
 data modify storage reds_vehicles:definitions args.transform[0] set from storage reds_vehicles:definitions working_action.arguments.scale
 execute store result storage reds_vehicles:definitions args.transform[15] float 1.0 run scoreboard players get vehicle.score_precision vehicle.local
 data modify entity @s transformation set from storage reds_vehicles:definitions args.transform
-data modify storage reds_vehicles:definitions working_action.arguments.scale set from entity @s
+data modify storage reds_vehicles:definitions working_action.arguments.scale set from entity @s transformation.scale[0]
 
 # Clean up temporary storage and entity
 data remove storage reds_vehicles:definitions args.transform
