@@ -261,11 +261,12 @@ events: [\
               }\
             },\
             {\
-              action: "playsound",\
+              action: "set_model",\
               arguments: {\
-                sound: "reds_vehicles:vehicle.biplane.engine_off"\
+                name: "display",\
+                value: "reds_vehicles:vehicle/biplane_off"\
               }\
-            }\
+            },\
         ]\
     },\
     {\
