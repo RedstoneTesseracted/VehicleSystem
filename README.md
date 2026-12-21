@@ -39,7 +39,7 @@ This datapack uses overlays to support multiple versions of the game with a sing
 
 |  Game Version  | Data Pack Version |
 | -------------- | ----------------- |
-| 1.21.6-26.3    | 1.0.0-alpha       |
+| 1.21.6-26.3    | 1.0.x-alpha       |
 
 
 # Credits
