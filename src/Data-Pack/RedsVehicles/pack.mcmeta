@@ -2,10 +2,10 @@
    "pack": {
       "pack_format": 81,
 	   "min_format": 80,
-	   "max_format": 121,
+	   "max_format": 129,
       "supported_formats": {
          "min_inclusive": 80,
-         "max_inclusive": 121
+         "max_inclusive": 129
       },
       "description": [
          {
@@ -49,6 +49,12 @@
 			   "min_format": 121,
 			   "max_format": 1024,
             "directory": "121"
+         },
+         {
+            "formats": [129, 1024],
+			   "min_format": 129,
+			   "max_format": 1024,
+            "directory": "129"
          }
       ]
    }
